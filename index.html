@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Shourya / 25</title>
+<meta name="description" content="25 chapters. One story. Made by Muskan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="light-leak" aria-hidden="true"></div>
+<div class="letterbox-top" aria-hidden="true"></div>
+<div class="letterbox-bottom" aria-hidden="true"></div>
+
+<!-- ================= INVITATION (Chapter 01) ================= -->
+<div class="invitation" id="invitation">
+  <div class="invitation-inner inv-sequence">
+    <div class="inv-line" data-seq>FOR SHOURYA</div>
+    <div class="inv-num" data-seq>23.08.2001</div>
+    <div class="inv-line" data-seq style="font-size:1rem;letter-spacing:.4em;">25</div>
+    <p class="inv-line-final" data-seq>Somewhere between all the ordinary days, you became my favourite part of life.</p>
+    <button class="btn enter-btn" id="enterBtn" data-seq>Enter</button>
+  </div>
+</div>
+
+<!-- ================= NAV ================= -->
+<nav class="site-nav" id="siteNav" aria-label="Site navigation">
+  <div class="nav-mark">SHOURYA / 25</div>
+  <div class="nav-progress">
+    <span id="navProgressText">02 / 25</span>
+    <span class="bar" id="navProgressBar"></span>
+  </div>
+  <button class="chapter-toggle" id="chapterToggle" aria-haspopup="true">Chapters</button>
+</nav>
+
+<aside class="chapter-panel" id="chapterPanel" aria-label="Chapter navigation">
+  <button class="chapter-close" id="chapterClose" aria-label="Close chapter menu">Close ✕</button>
+  <h4>Chapters</h4>
+  <ul class="chapter-list" id="chapterList"></ul>
+</aside>
+
+<div class="progress-rail" id="progressRail" aria-hidden="true">
+  <span>SHOURYA / 25</span>
+  <span class="rail" id="railFill"></span>
+</div>
+
+<main>
+
+<!-- ============================================================
+     CHAPTER 02 — HAPPY 25
+     ============================================================ -->
+<section class="section fullscreen tone-black happy25" id="s02" data-num="02" data-chapter="Happy 25">
+  <div class="section-wrap" style="width:100%;">
+    <h1 class="reveal">Happy 25th Birthday,<br><em>Shourya.</em></h1>
+    <p class="sub reveal reveal-delay-1">25 looks good on you.</p>
+    <p class="tease reveal reveal-delay-2">Although I reserve the right to tease you about getting old.</p>
+    <div id="happyNote" style="margin-top:3rem;max-width:520px;margin-left:auto;margin-right:auto;font-family:var(--font-display);font-style:italic;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--ivory-dim);display:flex;flex-direction:column;gap:1rem;"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 03 — BEFORE I KNEW YOU
+     ============================================================ -->
+<section class="section tone-deep" id="s03" data-num="03" data-chapter="Before I Knew You">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 03</div>
+    <h2 class="section-title before-intro reveal" id="beforeIntro"></h2>
+
+    <div class="photo-sequence" id="mount-childhood"></div>
+
+    <div class="childhood-video reveal" id="mount-childhood-video"></div>
+
+    <p class="before-caption reveal" id="beforeAfterChildhood"></p>
+
+    <div class="before-subhead reveal">
+      <div class="eyebrow" id="beforeFamilyHeading"></div>
+      <div class="photo-sequence family-grid" id="mount-family"></div>
+    </div>
+
+    <div class="mum-block">
+      <p class="before-lede reveal" id="mumOpening"></p>
+      <div class="photo-sequence mum-grid" id="mount-mum"></div>
+      <p class="before-caption reveal" id="mumBody"></p>
+      <p class="before-caption final reveal" id="mumFinal"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 04 — THE BOY BEHIND THE NAME
+     ============================================================ -->
+<section class="section tone-charcoal" id="s04" data-num="04" data-chapter="The Boy Behind the Name">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 04 — A Profile</div>
+    <h2 class="section-title reveal">The boy behind <span class="js-name-egg" style="cursor:default;">the name</span>.</h2>
+    <p class="section-lede reveal reveal-delay-1">Not him as my boyfriend. Him as a person — the version the world gets to see, and a few pieces only I do.</p>
+    <div class="profile-grid" style="align-items:flex-start;">
+      <div class="profile-portrait reveal" id="profilePortrait" style="position:sticky;top:6rem;"></div>
+      <div class="trait-list" id="mount-traits"></div>
+    </div>
+    <p class="section-lede reveal" style="margin-top:3rem;">I hope you know how much there is to be proud of.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 05 — IF I HAD TO DESCRIBE YOU
+     ============================================================ -->
+<section class="section fullscreen tone-black word-reveal" id="s05" data-num="05" data-chapter="If I Had to Describe You">
+  <div class="section-wrap" style="width:100%;">
+    <div class="eyebrow section-kicker">Chapter 05</div>
+    <div class="word-stage" id="wordStage"></div>
+    <p class="word-final" id="wordFinal">And somehow, none of these words are enough.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 06 — OUR STORY
+     ============================================================ -->
+<section class="section tone-deep" id="s06" data-num="06" data-chapter="Our Story">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 06 — A Timeline</div>
+    <h2 class="section-title reveal">Before there was us, there were two people who had no idea what was coming.</h2>
+    <div class="timeline" id="mount-timeline"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 07 — OUR GREATEST HITS
+     ============================================================ -->
+<section class="section tone-charcoal" id="s07" data-num="07" data-chapter="Our Greatest Hits">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 07 — A Memory Reel</div>
+    <h2 class="section-title reveal">Our greatest hits.</h2>
+    <p class="section-lede reveal reveal-delay-1">Every one of these plays like a scene from a film I never get tired of watching.</p>
+    <div class="reel" id="mount-reel"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 08 — THINGS ONLY WE UNDERSTAND
+     ============================================================ -->
+<section class="section tone-wine" id="s08" data-num="08" data-chapter="Things Only We Understand">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 08</div>
+    <h2 class="section-title reveal">Nobody else would understand why this is funny.</h2>
+    <p class="section-lede reveal reveal-delay-1">Tap a card to open the story.</p>
+    <div class="joke-grid" id="mount-jokes"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 09 — SHOURYA STARTER PACK
+     ============================================================ -->
+<section class="section tone-black" id="s09" data-num="09" data-chapter="Shourya Starter Pack">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 09 — The Moodboard</div>
+    <h2 class="section-title reveal">The Shourya starter pack.</h2>
+    <div class="moodboard" id="mount-starterpack"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 10 — A DAY IN THE LIFE
+     ============================================================ -->
+<section class="section tone-charcoal" id="s10" data-num="10" data-chapter="A Day in the Life">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 10</div>
+    <h2 class="section-title reveal">A day in the life of Shourya.</h2>
+    <div class="day-timeline" id="mount-day"></div>
+    <p class="section-lede reveal" id="dayOutro" style="margin-top:2.4rem;"></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 11 — THE LITTLE THINGS I NOTICE
+     ============================================================ -->
+<section class="section tone-deep" id="s11" data-num="11" data-chapter="The Little Things I Notice">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 11</div>
+    <h2 class="section-title reveal">You probably don't know that I notice these.</h2>
+    <div class="quiet-list" id="mount-littlethings"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 12 — YOU DON'T KNOW THIS, BUT...
+     ============================================================ -->
+<section class="section tone-black" id="s12" data-num="12" data-chapter="You Don't Know This, But...">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 12 — Private Notes</div>
+    <h2 class="section-title reveal">You don't know this, but&hellip;</h2>
+    <div class="confession-stack" id="mount-confessions"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 13 — 25 THINGS I LOVE ABOUT YOU
+     ============================================================ -->
+<section class="section tone-wine" id="s13" data-num="13" data-chapter="25 Things I Love About You">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 13 — The Signature Chapter</div>
+    <h2 class="section-title reveal">25 things I love about you.</h2>
+    <p class="section-lede reveal reveal-delay-1">Tap a number.</p>
+    <div class="things-grid" id="mount-25grid"></div>
+    <div class="thing-detail" id="thing-detail">Choose a number above.</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 14 — WHAT YOU DON'T REALISE YOU GAVE ME
+     ============================================================ -->
+<section class="section tone-charcoal" id="s14" data-num="14" data-chapter="What You Gave Me">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 14</div>
+    <h2 class="section-title reveal">What you don't realise you gave me.</h2>
+    <div class="gift-words" id="mount-giftwords"></div>
+    <p class="gift-final reveal">You gave me a version of life I didn't know I was waiting for.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 15 — OUR DISTANCE
+     ============================================================ -->
+<section class="section tone-deep" id="s15" data-num="15" data-chapter="Our Distance">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 15</div>
+    <h2 class="section-title reveal">Our distance.</h2>
+    <div class="distance-map">
+      <div class="distance-cities reveal">
+        <div class="city"><div class="city-label">Here</div><div class="city-name">India</div></div>
+        <div class="distance-line" aria-hidden="true"></div>
+        <div class="city"><div class="city-label">There</div><div class="city-name">London</div></div>
+      </div>
+      <div class="counters" id="mount-counters"></div>
+      <div class="distance-notes" id="mount-distancenotes"></div>
+    </div>
+    <p class="distance-outro reveal">Distance has been part of our story. It has never been the end of it.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 16 — DIFFERENT CITIES. SAME US.
+     ============================================================ -->
+<section class="section tone-black" id="s16" data-num="16" data-chapter="Different Cities. Same Us.">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 16</div>
+    <div class="taught-list" id="mount-lessons"></div>
+    <p class="taught-final reveal">Different cities.<br>Same us. ❤️🧿</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 17 — THE KISS JAR
+     ============================================================ -->
+<section class="section tone-charcoal kiss-jar-section" id="s17" data-num="17" data-chapter="The Kiss Jar">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 17</div>
+    <h2 class="section-title reveal">The Kiss Jar 💋</h2>
+    <p class="section-lede reveal reveal-delay-1">One kiss for every day I've had to miss you.</p>
+    <p class="section-lede reveal reveal-delay-2" style="margin-top:-2rem;">Unfortunately for you, that means the jar is getting very full. ❤️</p>
+
+    <div class="kiss-jar-stage reveal">
+      <button class="kiss-jar" id="kissJar" type="button" aria-label="Tap the kiss jar">
+        <span class="kiss-jar-glass">
+          <span class="kiss-jar-marks" id="kissJarMarks" aria-hidden="true"></span>
+          <span class="kiss-jar-glow" aria-hidden="true"></span>
+        </span>
+        <span class="kiss-jar-lid" aria-hidden="true"></span>
+      </button>
+      <div class="kiss-jar-float" id="kissJarFloat" aria-hidden="true"></div>
+    </div>
+
+    <div class="kiss-jar-readout">
+      <div class="kiss-count-num" id="kissCountNum" data-target="0">0</div>
+      <div class="kiss-count-label">Kisses Collected</div>
+      <p class="kiss-jar-line">for every day we've had to be apart.</p>
+      <p class="kiss-jar-line gold">But not the days I got to have you. ❤️</p>
+      <p class="kiss-jar-line" id="kissTogetherLine"></p>
+      <p class="kiss-jar-line">Those were the days I got you in real life.</p>
+      <p class="kiss-jar-caught" id="kissCaughtLine"></p>
+    </div>
+
+    <details class="kiss-jar-details">
+      <summary>A few details</summary>
+      <div class="kiss-jar-details-body">
+        <div><span>Kiss Jar began</span><span>11 October 2025</span></div>
+        <div><span>Days together</span><span id="kissDetailTogether">—</span></div>
+        <div><span>Days apart</span><span id="kissDetailApart">—</span></div>
+      </div>
+    </details>
+
+    <p class="kiss-jar-closing" id="kissJarClosing"></p>
+
+    <p class="kiss-jar-secret" id="kissSecret" tabindex="0" role="button">PS. I fully intend to collect all of these in person.</p>
+    <p class="kiss-jar-secret-reveal" id="kissSecretReveal"></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 18 — IF I COULD FREEZE ONE MOMENT
+     ============================================================ -->
+<section class="section fullscreen freeze" id="s18" data-num="18" data-chapter="Freeze One Moment">
+  <div class="freeze-photo" id="freezePhoto"></div>
+  <div class="section-wrap freeze-content">
+    <h2 class="reveal">If I could freeze time anywhere, I'd probably choose this.</h2>
+    <p class="freeze-story reveal reveal-delay-1" id="freezeStory"></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 19 — THE FUTURE WE HAVEN'T LIVED YET
+     ============================================================ -->
+<section class="section tone-deep" id="s19" data-num="19" data-chapter="The Future We Haven't Lived Yet">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 19</div>
+    <h2 class="section-title reveal">There are still so many versions of us we haven't met yet.</h2>
+    <div class="future-grid" id="mount-future"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 20 — OUR UNFINISHED BUCKET LIST
+     ============================================================ -->
+<section class="section tone-black" id="s20" data-num="20" data-chapter="Our Unfinished Bucket List">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 20</div>
+    <h2 class="section-title reveal">Our unfinished bucket list.</h2>
+    <div class="bucket-list" id="mount-bucket"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 21 — THE SHOURYA ARCHIVE
+     ============================================================ -->
+<section class="section tone-charcoal" id="s21" data-num="21" data-chapter="The Shourya Archive">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 21 — An Archive</div>
+    <h2 class="section-title reveal">The Shourya archive.</h2>
+    <p class="section-lede reveal reveal-delay-1">A small museum of a life. Open a folder.</p>
+    <div class="archive-grid" id="mount-archive"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 22 — THE THINGS I WANT FOR YOU
+     ============================================================ -->
+<section class="section tone-deep" id="s22" data-num="22" data-chapter="What I Want for You">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 22</div>
+    <h2 class="section-title reveal">The things I want for you.</h2>
+    <div class="wish-list" id="mount-wishes"></div>
+    <div class="mum-block" style="margin-top:4rem;padding-top:3rem;">
+      <div class="before-lede reveal" id="mount-mumblessing" style="display:flex;flex-direction:column;gap:1rem;color:var(--gold);"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 23 — ONE DAY, WHEN WE LOOK BACK
+     ============================================================ -->
+<section class="section tone-black" id="s23" data-num="23" data-chapter="One Day, When We Look Back">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal">Chapter 23</div>
+    <div class="lookback-list" id="mount-lookback"></div>
+    <p class="lookback-final reveal" id="lookbackFinal"></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 24 — THE BIRTHDAY VAULT
+     ============================================================ -->
+<section class="section vault" id="s24" data-num="24" data-chapter="The Birthday Vault">
+  <div class="section-wrap vault-inner">
+    <div class="eyebrow reveal">One Last Secret</div>
+    <div class="vault-lock" aria-hidden="true">🔒</div>
+    <h2 class="section-title reveal" style="font-size:clamp(1.8rem,4vw,2.6rem);">There's something I hid here for you.</h2>
+    <p class="section-lede reveal" id="vaultHint" style="margin:1rem auto 0;">Hint: <span id="vaultHintText"></span></p>
+    <form class="vault-form" id="vaultForm" autocomplete="off">
+      <label for="vaultInput" style="position:absolute;left:-9999px;">Enter the password</label>
+      <input class="vault-input" id="vaultInput" type="text" placeholder="ENTER PASSWORD" required>
+      <button class="btn" type="submit">Unlock</button>
+    </form>
+    <div class="vault-error" id="vaultError"></div>
+    <div class="vault-content" id="vaultContent">
+      <div id="mount-vault"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAPTER 25 — THE LETTER (+ CLOSING SEQUENCE)
+     ============================================================ -->
+<section class="section tone-black" id="s25" data-num="25" data-chapter="The Letter">
+  <div class="section-wrap">
+    <div class="eyebrow section-kicker reveal" style="text-align:center;display:block;">Chapter 25</div>
+    <h2 class="section-title reveal" style="text-align:center;">A letter I wish I could hand you tonight.</h2>
+    <div class="letter-wrap reveal">
+      <div class="letter-paper">
+        <div class="letter-body" id="mount-letter"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Closing sequence — part of Chapter 25, not a separate chapter -->
+  <div class="finale" id="letterFinale" style="margin-top:6rem;">
+    <div class="finale-inner">
+      <p class="finale-line" data-fseq>Another year of you.</p>
+      <p class="finale-line" data-fseq>Another year of us.</p>
+      <p class="finale-line" data-fseq>And somehow, I'd still choose you.</p>
+      <p class="finale-line" data-fseq>Every time.</p>
+      <p class="finale-line big" data-fseq>Happy 25th Birthday,<br>Shourya.</p>
+      <p class="finale-line" data-fseq>25 years of you.</p>
+      <p class="finale-line" data-fseq>One lifetime of memories still waiting to happen.</p>
+      <p class="finale-line tiny" data-fseq>Made with love, from India to London.</p>
+      <p class="finale-final-hint" id="finaleHint">Now come back to me,<br>because I can't wait to see youuuu. ❤️🧿</p>
+      <span class="hidden-25" title="">25</span>
+    </div>
+    <span class="hidden-star" style="bottom:6%;right:8%;" aria-hidden="true">✦</span>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">Close ✕</button>
+  <div id="lightboxContent"></div>
+</div>
+
+<!-- ================= EASTER EGG TOAST ================= -->
+<div class="egg-toast" id="eggToast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
